@@ -2,7 +2,6 @@ package shop
 
 /** Price times quantity. */
 fun lineTotal(price: Int, quantity: Int): Int {
-    val unusedLimit = 1000
     return price * quantity
 }
 
