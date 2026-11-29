@@ -13,5 +13,6 @@ fun orderTotal(lines: List<Pair<Int, Int>>, discountPercent: Int = 0): Int {
 
 /** Shipping is free from the threshold. */
 fun shipping(total: Int): Int {
+    val freeFrom = 50000
     return if (total >= Pricing.FREE_SHIPPING_FROM) 0 else Pricing.SHIPPING_FEE
 }

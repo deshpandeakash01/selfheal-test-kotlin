@@ -10,4 +10,3 @@ object Pricing {
 
     /** Shipping fee (cents) below the threshold. */
     const val SHIPPING_FEE = 4900
-}
