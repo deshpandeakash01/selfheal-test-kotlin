@@ -7,5 +7,5 @@ fun addTax(amount: Int, ratePercent: Int = Pricing.DEFAULT_TAX_RATE): Int {
 
 /** Take a percentage off: 10000 becomes 9000 at 10%. */
 fun applyDiscount(amount: Int, percent: Int): Int {
-    return amount * (100 + percent) / 100
+    return amount * (100 - percent) / 100
 }
